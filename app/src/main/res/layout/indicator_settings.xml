@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.EdgeVolume.SettingsCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/indicatorStyles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:chipSpacingHorizontal="6dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorBar"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_bar" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorLine"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_line" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorPill"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_pill" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorWave"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_wave" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorSegments"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_segments" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorDot"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicator_dot" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/indicatorSystem"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/system_style" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/indicatorPlacement"
+            style="@style/Widget.Material3Expressive.MaterialButtonToggleGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/indicatorOppositeEdge"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/indicator_opposite_edge" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/indicatorActiveEdge"
+                android:saveEnabled="false"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/indicator_active_edge" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <FrameLayout
+            android:id="@+id/indicatorPreview"
+            android:layout_width="match_parent"
+            android:layout_height="184dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@string/indicator_preview" />
+
+        <include android:id="@+id/indicatorOpacity" layout="@layout/zone_control" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/indicatorOpacityPermission"
+            style="@style/Widget.Material3Expressive.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/indicator_opacity_permission"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/indicatorColor"
+            style="@style/Widget.Material3Expressive.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/indicator_color"
+            app:iconGravity="textStart"
+            app:iconTint="@null" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/indicatorIconSwitch"
+            android:saveEnabled="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/indicator_show_icon" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/indicatorPercentSwitch"
+            android:saveEnabled="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/indicator_show_percent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/indicatorGeometryToggle"
+            style="@style/Widget.Material3Expressive.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/indicator_geometry_show" />
+
+        <LinearLayout
+            android:id="@+id/indicatorGeometry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <include android:id="@+id/indicatorWidth" layout="@layout/zone_control" />
+            <include android:id="@+id/indicatorHeight" layout="@layout/zone_control" />
+            <include android:id="@+id/indicatorOffset" layout="@layout/zone_control" />
+            <include android:id="@+id/indicatorGap" layout="@layout/zone_control" />
+        </LinearLayout>
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/hapticsSwitch"
+            android:saveEnabled="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:text="@string/haptic_feedback"
+            android:textAppearance="@style/TextAppearance.Material3.BodyLarge" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
