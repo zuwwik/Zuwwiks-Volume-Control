@@ -1,0 +1,35 @@
+<resources>
+    <style name="Theme.VolumeControlOverlay" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="snackbarButtonStyle">@style/Widget.Material3.Button.TextButton.Snackbar</item>
+    </style>
+    <style name="Theme.VolumeControlOverlay.Output">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="TextAppearance.EdgeVolume.Value" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+    <style name="TextAppearance.EdgeVolume.Section" parent="TextAppearance.Material3.TitleMedium.Emphasized">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <style name="Widget.EdgeVolume.SettingsCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <style name="Widget.EdgeVolume.SettingsSlider" parent="Widget.Material3Expressive.Slider.Small">
+        <item name="android:minHeight">48dp</item>
+        <item name="labelBehavior">gone</item>
+        <item name="tickVisibilityMode">hidden</item>
+        <item name="trackStopIndicatorSize">0dp</item>
+    </style>
+    <style name="Widget.EdgeVolume.RingerButton" parent="Widget.Material3Expressive.Button.TonalButton">
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:singleLine">false</item>
+    </style>
+</resources>

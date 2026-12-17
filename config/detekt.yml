@@ -1,0 +1,48 @@
+complexity:
+  ComplexCondition:
+    threshold: 5
+  CyclomaticComplexMethod:
+    threshold: 18
+  LongMethod:
+    threshold: 80
+  LongParameterList:
+    functionThreshold: 7
+    constructorThreshold: 9
+  NestedBlockDepth:
+    threshold: 5
+  TooManyFunctions:
+    thresholdInClasses: 24
+
+exceptions:
+  TooGenericExceptionCaught:
+    excludes:
+      - '**/RootAudioCommand.kt'
+      - '**/RootAudioClient.kt'
+      - '**/RootSession.kt'
+      - '**/SettingsTransfer.kt'
+
+performance:
+  SpreadOperator:
+    excludes:
+      - '**/VolumeIndicator.kt'
+
+style:
+  MagicNumber:
+    excludes:
+      - '**/ui/**'
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/MotionSettings.kt'
+    ignoreNumbers: ["-1", "0", "1", "2", "3", "4", "100"]
+    ignoreEnums: true
+    ignoreRanges: true
+    ignoreLocalVariableDeclaration: true
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreNamedArgument: true
+  ReturnCount:
+    max: 6
+  LoopWithTooManyJumpStatements:
+    maxJumpCount: 2
+  DestructuringDeclarationWithTooManyEntries:
+    maxDestructuringEntries: 4
