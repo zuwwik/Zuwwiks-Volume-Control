@@ -1,5 +1,5 @@
 [versions]
-ktlint = "12.1.2"
+ktlint = "15.0.1"
 detekt = "1.23.8"
 agp = "8.13.1"
 kotlin = "2.0.21"
